@@ -1,0 +1,1 @@
+postgres:x:126:129:PostgreSQL administrator:/var/lib/postgresql:/bin/bash
