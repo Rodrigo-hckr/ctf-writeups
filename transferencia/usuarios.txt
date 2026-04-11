@@ -1,0 +1,6 @@
+carlos:qwerty
+maria:123456
+guest:guest
+admin:admin
+test:user123
+alberto:admin123

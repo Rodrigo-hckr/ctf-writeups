@@ -1,0 +1,29 @@
+# Nmap 7.98 scan initiated Fri Apr 10 20:40:30 2026 as: /usr/lib/nmap/nmap --privileged -sV -sC -p- --open -T4 -oN /home/kali/ctf-writeups/transferencia/nmap/initial_scan.txt 172.17.0.2
+Nmap scan report for 172.17.0.2
+Host is up (0.0000030s latency).
+Not shown: 65532 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+21/tcp open  ftp     vsftpd 3.0.5
+| ftp-syst: 
+|   STAT: 
+| FTP server status:
+|      Connected to 172.17.0.1
+|      Logged in as ftp
+|      TYPE: ASCII
+|      No session bandwidth limit
+|      Session timeout in seconds is 300
+|      Control connection is plain text
+|      Data connections will be plain text
+|      At session startup, client count was 4
+|      vsFTPd 3.0.5 - secure, fast, stable
+|_End of status
+| ftp-anon: Anonymous FTP login allowed (FTP code 230)
+|_drwxr-xr-x    1 65534    65534        4096 Nov 27 03:15 pub
+22/tcp open  ssh     OpenSSH 10.0p2 Debian 7 (protocol 2.0)
+80/tcp open  http    nginx
+|_http-title: Transferencia
+MAC Address: 8E:EE:77:76:FB:22 (Unknown)
+Service Info: OSs: Unix, Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Apr 10 20:40:38 2026 -- 1 IP address (1 host up) scanned in 8.07 seconds
